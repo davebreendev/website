@@ -24,9 +24,7 @@ export default function Header() {
           <p><NavLink to="/influences" style={({ isActive }) => ({
             color: isActive ? "rgba(165, 163, 163, 0.73)" : "white"
           })}>Influences</NavLink></p>
-          <p><NavLink to="/contact" style={({ isActive }) => ({
-            color: isActive ? "rgba(165, 163, 163, 0.73)" : "white"
-          })}>Contact</NavLink></p>
+          <p><NavLink to="/#contact" style={{color: "white"}}>Contact</NavLink></p>
         </div>
       </div>
     </div>

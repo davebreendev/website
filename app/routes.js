@@ -1,7 +1,7 @@
 import { layout, route, index } from "@react-router/dev/routes";
 
 export default [
-  layout("./layouts/appLayout.jsx", { id: "app-data" }, [
+  layout("./layouts/appLayout.jsx", [
     index("./routes/home.jsx"),
     route("whoami", "./routes/whoami.jsx", [
       route("gallery/:topic", "./routes/gallery.jsx", { id: "whoami-gallery" }),
@@ -18,7 +18,6 @@ export default [
     route("interests", "./routes/interests.jsx", [
       route("gallery/:topic", "./routes/gallery.jsx", { id: "interests-gallery" }),
     ]),
-    route("*", "./pages/pageNotFound/PageNotFound.jsx"),
-    route("contact", "./pages/contact/ContactSent.jsx"),
+    route("*", "./routes/pageNotFound.jsx"),
   ])
 ]

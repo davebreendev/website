@@ -30,7 +30,7 @@ export default function EducationHome() {
               <div className={styles.institutionDescription}>
                 {description.map((paragraph, index) => {
                   return (
-                    <p id={index} key={index}>{paragraph}</p>
+                    <p key={`institute-description-${index}`}>{paragraph}</p>
                   )
                 })}
               </div>

@@ -1,4 +1,3 @@
-import { Prisma } from "../generated/prisma/client";
 import { prisma } from "./db";
 
 export async function getWebsiteData() {

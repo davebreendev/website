@@ -11,7 +11,7 @@ export default function WhoamiHome() {
         <div className={styles.whoamiContent}>
           <h2>{whoami.greeting}</h2>
           {intro.map((paragraph, index) => {
-            return <p id={index} key={index}>{paragraph}</p>
+            return <p key={`whoami-greeting-${index}`}>{paragraph}</p>
           })}
         </div>
         <div className={styles.returnHome} >
