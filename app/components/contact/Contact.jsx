@@ -8,12 +8,11 @@ export default function Contact() {
 
   const handleSubmit = e => {
     e.preventDefault();
-    navigate('/contact');
+    alert('Contact submitted');
   }
 
   return (
     <div className={styles.contact} id="contact">
-      <h3>davebreendev@gmail.com</h3>
       <form onSubmit={handleSubmit} method="POST">
         <div className={styles.name}>
           <label htmlFor="name">Name: </label>

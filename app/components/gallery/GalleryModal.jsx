@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 
 import { getCentralImageUrl } from '../../utils/imageResolver';
 import { useScrollLockModal } from '../../hooks/useScrollLockModal';

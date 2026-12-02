@@ -15,21 +15,22 @@ export async function loader({ params }) {
 export default function Gallery() {
 
   const location = useLocation();
-  const pathname = location.pathname.split('/').filter(Boolean);
-  const galleryIndex = pathname.indexOf('gallery');
-  const source = pathname.slice(0, galleryIndex);
-
-  console.log(`source: /${source}`);
+  const pathURL = location.pathname.split('/').filter(Boolean);
+  const galleryIndex = pathURL.indexOf('gallery');
+  const source = galleryIndex > 0
+    ? pathURL.slice(0, galleryIndex).join("/")
+    : pathURL[0] ?? "";
 
   const navigate = useNavigate();
   const { topic, galleryImages } = useLoaderData();
 
   function onClose() {
-    if (location.key !== "default") {
-      navigate(-1);
+    const historyIndex = window.history.state?.idx;
+    if (typeof historyIndex === "number" && historyIndex > 0) {
+      navigate(-1, {preventScrollReset: true});
     }
     else {
-      navigate(`/${source}`, {preventScrollReset: true});
+      navigate(`/${source}#${topic}`, { replace: true });
     }
   }
 

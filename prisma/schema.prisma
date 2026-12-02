@@ -65,8 +65,6 @@ model galleries {
 model images {
   id            Int     @id @default(autoincrement())
   name          String
-  height        Int
-  width         Int
   alt           String
   source        String
   caption       String

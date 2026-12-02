@@ -16,7 +16,7 @@ export default function EmploymentHome() {
               if (job.employer_id === employer.id) {
                 return (
                   <div className={styles.job} key={index}>
-                    <h4>{job.role} - {job.term}</h4>
+                    <h4>{job.role}<br/>{job.term}</h4>
                     <p>{job.description}</p>
                   </div>
                 )
