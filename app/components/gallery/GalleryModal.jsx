@@ -3,6 +3,7 @@ import { useCallback, useRef, useState } from 'react';
 import { getCentralImageUrl } from '../../utils/imageResolver';
 import { useScrollLockModal } from '../../hooks/useScrollLockModal';
 import { useFocusTrapModal } from '../../hooks/useFocusTrapModal';
+
 import styles from './GalleryModal.module.css';
 
 export function GalleryModal({ onClose, topic, galleryImages }) {
