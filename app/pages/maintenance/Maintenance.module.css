@@ -1,0 +1,23 @@
+.Maintenance {
+  background-image: url("/images/background.jpg");
+  background-attachment: fixed;
+  background-size: cover;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 5rem;
+  align-items: center;
+  padding: 2rem;
+  justify-content: center;
+  font-family: Damion, cursive;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.contrastPanel {
+  padding: 2rem;
+  height: 50%;
+  background-color: rgb(255, 255, 255, 0.3);
+  border-radius: 2rem;
+}

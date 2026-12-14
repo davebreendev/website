@@ -1,4 +1,4 @@
-import { data, isRouteErrorResponse, useLoaderData, useLocation, useNavigate, useRouteError } from "react-router";
+import { isRouteErrorResponse, useLoaderData, useLocation, useNavigate, useRouteError } from "react-router";
 import { GalleryModal } from '../components/gallery/GalleryModal';
 import { ErrorModal } from '../components/error/ErrorModal';
 
@@ -13,7 +13,7 @@ export async function loader({ params }) {
     return { topic, galleryImages };
   }
   else {
-    throw data(`No gallery available for topic ${topic}`, { status: 404 });
+    throw new Response(`No gallery available for topic ${topic}`, { status: 404 });
   }
 }
 
